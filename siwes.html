@@ -1,0 +1,72 @@
+<!--This is my start -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanonos | Siwes Form</title>
+    <link href="images2/favicon.jpg" rel="icon"> 
+    <link rel="stylesheet" href="form.css"> <!--This the link that i connect with external CSS-->
+</head>
+<body>
+ <!--This is running  text--> 
+ <marquee><span style="color: red;">Note:</span> After filling the form you are going to be Notify Through Your Email Address You Used..</marquee>
+ 
+ <h1>Register for <span style="color: rgb(255, 24, 24);font-weight: 700px;"> SIWES </span></h1>
+ 
+ <p> Please fill the form below to register for your SIWES:</p>
+
+ <!--This is form container-->
+ <div class="form-container">
+   <!--This is my form -->
+    <form action="https://formspree.io/f/xpwjljzn" method="POST">
+        <input type="First name" name="first name" placeholder=" First name / E.g Zayyat " required>
+        <input type="last name" name="Last name" placeholder="Last name/ E.g Ibrahim" required>
+        <input type="email" name="Email Address" placeholder=" Email address/you@gmail.com"required>
+        <input type="Phone" name="Phone No" placeholder="Phone No" required minlength="11" maxlength="12"><br>
+        <input type="parent" name="Guidiance Phone No" placeholder="Guidiance Phone No" required maxlength="11">
+        <input type="institution" name="Institution" placeholder="Institution/E.g Federal Polytechnic" required><br>
+        <br>
+        <select id="Relationship" name="Gender" required>
+            <option class="select title">Gender</option >
+            <option class="Mr">Male</option>
+            <option class="Mr">Female</option>
+        </select>
+        <select id="Siwes" name="SIwes Duration" required>
+            <option class="select title">Choose SIWES Duration</option>
+            <option class="Mr">4 Months</option>
+            <option class="Mr">1 Year</option>
+        </select>
+        <select id="COurse" name="Course to study" required>
+            <option class="Course of study"> Choose Course of study</option>
+            <option class="Mr">Hardware and networking</option>
+            <option class="Mr">Web development and design</option>
+            <option class="Mr">Cyber Security</option>
+        </select><br>
+        <label for="siwes">Date of Birth</label>
+        <input type="date" placeholder="Siwes Duration" name="date of birth"  required><br>
+        <label for="siwes">Contact Address</label>
+        <input type="text" placeholder="Contact Address" name="contact address" required>
+        <select id="COurse" name="How Did you hear about us" required>
+            <option class="Course of study" aria-placeholder="Choose"> How did you hear about us</option>
+            <option class="Mr">Friend</option>
+            <option class="Mr">Organization</option>
+            <option class="Mr">Social media </option>
+        </select>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<div class="footer">
+    <div class="logo">
+        <span style="background-color:  rgb(4, 4, 145);margin-top: 100px; color: white; padding: 10px; border-radius: 40px; margin: 10px;">SC</span>
+        <span style="color: white; font-size: 20px; font-weight: bolder;"> ShanonosComputer</span>
+    </div>
+    <span style="text-align: center; color: rgb(255, 255, 255); font-size: 16px; font-weight: 400;">Address: Shop No 2. ATBU small gate Yelwa Tudu Bauchi, Bauchi State.  </span><br>
+    <span style="text-align: center; color: rgb(255, 255, 255); font-size: 16px; font-weight: 400;">Contact us: +234 81-3680-3264  </span><br>
+    <span style="text-align: center; color: rgb(255, 255, 255); font-size: 16px; font-weight: 600;">&copy 2025 Alright researved @ Shanonos Tech 2025 </span><br>
+</div>
+</body>
+</html>
+<!--This is end of my code-->

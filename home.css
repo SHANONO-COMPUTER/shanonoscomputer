@@ -1,0 +1,259 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: aliceblue;
+}
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+header .logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+header nav li{
+    list-style: none;
+    display: inline-block;
+}
+header nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+header nav .Apply{
+    background-color: rgb(4,4,145);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+img{
+    float: right;
+    border-radius: 70px 30%;
+    opacity: 1;
+    transform: translateY(8%);
+    animation: sideleft 8s ease-out forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes sideleft{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero-image{
+    background-color: rgb(238, 242, 250);
+    padding: 20px;
+    margin-top: 20px;
+    padding-bottom: 40px;
+    border-radius: 20px;
+    
+}
+.hero-text{
+    margin-top: 50px;
+margin-left: 30px;
+}
+h1{
+    margin-bottom: 20px;
+    font-size: 80px;
+    color: rgb(4, 4, 145);
+    opacity: 0;
+    transform: translateX(-100%);
+    animation: sideleft 2s ease-out forwards;
+}
+   @keyframes sideleft{
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+P{
+    font-size: 22px;
+    line-height: 35px;
+    
+}
+.hero-button{
+    margin-top: 15px;
+}
+button{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    background-color: rgb(4, 4, 145);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+}
+/* About Us */
+.about-container{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.about-container h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.about-container img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Services */
+.services-container{
+    padding: 40px;
+    background-color: white;
+    text-align: center;
+}
+.services-container h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.services-container h4{
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+.services-container .item{
+    margin-bottom: 25px;
+cursor: pointer;
+}
+.services-container .item h3{
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+/* Application */
+.siwes-applcations{
+    padding: 40px;
+    text-align: center;
+    background-color: rgb(230, 235, 245);
+}
+.siwes-applcations h4{
+    font-size: 26px;
+}
+
+/* Footer */
+.footer{
+    margin-top: 50px;
+    background-color: rgb(4,4,145);
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+.footer .logo{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+h4{
+    font-size: 30px;
+    text-align: center;
+    background-image:  linear-gradient(rgba(5, 33, 95, 0.788), rgb(5,33,95,0.788)),url(images/about.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-size: 40px;
+    padding: 10px;
+}
+.footer{
+    margin-top: 200px;
+    background-color: rgb(4, 4, 145) ;
+    padding: 50px;
+}
+/* ======================== */
+/* ✅ Responsive Design */
+/* ======================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header nav{
+        margin-top: 10px;
+        flex-wrap: wrap;
+    }
+    .hero-text{
+        position: static;
+        color: black;
+        text-align: center;
+        margin-top: 15px;
+    }
+    .hero-text h1{
+        font-size: 32px;
+    }
+    .about-container{
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-container h2{
+        font-size: 24px;
+    }
+    .services-container h2{
+        font-size: 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header{
+        padding: 10px 20px;
+    }
+    header .logo{
+        font-size: 18px;
+    }
+    header nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-text h1{
+        font-size: 24px;
+    }
+    .hero-text p{
+        font-size: 16px;
+    }
+    .hero-button button{
+        width: 100%;
+    }
+    .about-container{
+        padding: 20px;
+    }
+    .about-container span{
+        font-size: 18px;
+    }
+    .services-container h4{
+        font-size: 18px;
+    }
+    .siwes-applcations h4{
+        font-size: 20px;
+    }
+    .footer{
+        padding: 20px;
+        font-size: 14px;
+    }
+}
+
+

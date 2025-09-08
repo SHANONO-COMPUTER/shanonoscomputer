@@ -1,0 +1,262 @@
+<!--This is my start -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanonos Training | Form</title>
+    <link href="images2/favicon.jpg" rel="icon">        
+    <style>
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 1rem;  
+    background-color: aliceblue;
+}
+h4{
+    font-size: 30px;
+}
+#disclaimer {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 20px auto;
+    width: 30%;
+    font-family: Arial, sans-serif;
+}
+#disclaimer h2 {
+    line-height: 20px;
+    color: #c00;
+    text-align: center;
+}
+#disclaimer button{
+    cursor: pointer;
+    border: none;
+    padding: 6px;
+    background-color:rgba(0, 28, 151, 0.637);
+    color: white;
+    font-weight: 700;
+}
+h1{
+    text-align: center;
+    background-image:linear-gradient(rgba(0, 28, 151, 0.637),rgba(3, 47, 114, 0.699)), url(images/about.jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px;
+    color: white;
+    text-shadow: 0, 0, 10px,black;
+    font-size: 40px;
+}
+p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.form-container{
+    background-color: white;
+    width: 80%;
+    margin-left: 150px;
+    height: 900px;
+    padding: 10px;
+}
+form{
+    margin: 15px;
+}
+input{
+    padding: 14px;
+    width: 39%;
+    margin: 6px;
+    font-size: 17px;
+    background-color: rgb(244, 247, 248);
+    border: none;
+    border-radius: 9px;
+}
+select{
+    margin: 10px;
+    padding: 14px;
+    border: none;
+    background-color: rgb(244, 247, 248);
+    font-size: 17px;
+    width: 30%;
+}
+button{
+    border: none;
+    cursor: pointer;
+    padding: 10px 40px;
+    background-color: rgb(99, 99, 248) ;
+    color: white;
+    font-size: large;
+    border-radius: 8px;
+}
+label{
+    font-size: large;
+}
+.footer{
+    margin-top: 200px;
+    background-color: rgb(4, 4, 145) ;
+    padding: 50px;
+}
+
+/* -------- RESPONSIVE CODE -------- */
+@media (max-width: 1024px) {
+    .form-container {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        height: auto;
+    }
+    #disclaimer {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    #disclaimer {
+        width: 90%;
+    }
+    h1 {
+        font-size: 28px;
+        padding: 20px;
+    }
+    h4 {
+        font-size: 24px;
+    }
+    .form-container {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+        height: auto;
+        padding: 15px;
+    }
+    input, select {
+        width: 100%;
+        margin: 10px 0;
+    }
+    button {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+    }
+    p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+        padding: 15px;
+    }
+    h4 {
+        font-size: 20px;
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+    }
+    input, select {
+        font-size: 16px;
+        padding: 12px;
+    }
+    button {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+
+</html>
+<body>
+ <!--This is running  text--> 
+ <marquee><span style="color: red;">Note:</span> After filling the form you are going to be contacted through your personal Email or Next of kin Phone No if we have accept your request..</marquee>
+
+ <div id="disclaimer">
+  <h2>Notice:</h2>
+  <p style="color: black;"><span style="color: red;"> Next of Kin Email Address or Phone No must be active please.<br> <span style="color: rgb(1, 2, 80) ; line-height: 30px; text-align: center;">Thank You!</span>  </span> </p>
+  <button onclick="document.getElementById('disclaimer').style.display='none'">Close</button>
+ </div>
+
+ <h1>Shanonos Registration <span style="color: rgb(255, 24, 24);font-weight: 700px;"> Form </span></h1>
+ 
+ <p> Please fill the form below to register for our tranings:</p>
+
+ <div class="form-container">
+    <form action="https://formspree.io/f/xeolzlqp" method="POST">
+        <h4>Personal Information</h4><hr>
+        <label for="first name">First name *</label>
+        <input type="First name" name="first name" placeholder=" First name / E.g Zayyat " required>
+        <label for="first name">Last name*</label>
+        <input type="last name" name="Last name" placeholder="Last name/ E.g Ibrahim" required>
+        <label for="Surname">Surname</label>
+        <input type="Surname" name="Surname" placeholder="Surname/ E.g Yunusa" required>
+        <label for="email">Email address</label>
+        <input type="email" name="Email Address" placeholder=" Email address/you@gmail.com"required>
+        <label for="phone No">Optional</label>
+        <input type="parent" name="Phone No" placeholder="Phone No" required maxlength="11">
+                <label for="State of Origin">State/Origin</label>
+        <input type="state" name="State of Origin" placeholder="State of Origin">
+        <label for="Gender">Gender</label>
+        <select id="Relationship" name=" Gender" required>
+            <option class="select title">Select Gender</option >
+            <option class="Mr">Male</option>
+            <option class="Mr">Female</option>
+        </select>  
+        <br>
+        <label for="siwes">Date of Birth</label>
+        <input type="date" placeholder="Siwes Duration" required>
+        <label for="duration">Duration</label>
+        <select id="Select duration" name="Duration" required>
+            <option class="select title">Choose Duration of training</option>
+            <option class="Mr">3 Months</option>
+            <option class="Mr">6 Months</option>
+            <option class="Mr">1 Year</option>
+        </select>
+        <br>
+        <label for="course">Select training</label>
+        <select id="Course" name="Select training" required>
+            <option class="Course of study"> Choose training e.g office, Design, internet</option>
+            <option class="Mr">Microsoft office</option>
+            <option class="Mr">Graphic design</option>
+            <option class="Mr">Internet</option>
+                        <option class="Mr">All</option>
+        </select>
+        <label for="tribe">Tribe</label>
+        <input type="parent" name="Tribe" placeholder="Tribe" required><br>
+        <label for="siwes">Contact Address</label>
+        <input style="height: 80px;" type="text" placeholder="Contact Address" required>
+        <br>
+
+        <section id="next">
+            <h4>Next of Kin Details</h4><hr>
+            <label for="first name">First name</label>
+            <input type="First name" name="first name" placeholder=" First name " required>
+            <label for="first name">Last name</label>
+            <input type="last name" name="Last name" placeholder="Last name" required>
+            <label for="Surname">Surname</label>
+            <input type="Surname" name="Surname" placeholder="Surname" required>
+            <label for="email">Email address</label>
+            <input type="email" name="Email Address" placeholder=" Email address/you@gmail.com"required>
+            <label for="phone No">Phone No</label>
+            <input type="parent" name="Guidiance Phone No" placeholder="Phone No" required maxlength="11">
+            <label for="Gender">Gender</label>
+            <select id="Relationship" name=" Gender" required>
+                <option class="select title">Select Gender</option >
+                <option class="Mr">Male</option>
+                <option class="Mr">Female</option>
+            </select>  
+            <br>
+            <label for="siwes">Contact Address</label>
+            <input style="height: 80px;" type="text" placeholder="Contact Address" required>
+        </section>        
+        <button type="submit">Register</button>
+    </form>
+ </div>
+</body>
+</html>
+<!--This is end of my code-->
